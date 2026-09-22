@@ -1,0 +1,776 @@
+{
+  "version": "1.0.0",
+  "rss": "https://github.com/consixou/Shield-Network-Releases/releases.atom",
+  "servers": [
+    {
+      "id": "shield-network",
+      "name": "Shield Network",
+      "description": "Serveur moddé Shield Network — métiers, quêtes, boutique, claims.",
+      "icon": "https://raw.githubusercontent.com/consixou/Shield-Network-Releases/main/launcher/icon.png",
+      "version": "1.0.0",
+      "address": "game06.helloserv.fr:25516",
+      "minecraftVersion": "1.21.1",
+      "neoforgeVersion": "21.1.250",
+      "mainServer": true,
+      "autoconnect": true,
+      "javaOptions": {
+        "supported": ">=21",
+        "suggestedMajor": 21,
+        "ram": {
+          "recommended": 6144,
+          "minimum": 4096
+        }
+      },
+      "modules": [
+        {
+          "id": "3.1.0-BFT_mod-1.21-1.21.1",
+          "name": "3.1.0-BFT_mod-1.21-1.21.1",
+          "type": "File",
+          "artifact": {
+            "size": 2561292,
+            "MD5": "a407d845efe85815d6b512b82ba3a14a",
+            "path": "mods/3.1.0-BFT_mod-1.21-1.21.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/3.1.0-BFT_mod-1.21-1.21.1.jar"
+          }
+        },
+        {
+          "id": "BetterEnd-21.0.34",
+          "name": "BetterEnd-21.0.34",
+          "type": "File",
+          "artifact": {
+            "size": 97673585,
+            "MD5": "4c0020b997a865308839e595f1354d82",
+            "path": "mods/BetterEnd-21.0.34.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/BetterEnd-21.0.34.jar"
+          }
+        },
+        {
+          "id": "BetterNether-21.0.26",
+          "name": "BetterNether-21.0.26",
+          "type": "File",
+          "artifact": {
+            "size": 26656311,
+            "MD5": "110052c7b6089deaa2e553a9398a8302",
+            "path": "mods/BetterNether-21.0.26.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/BetterNether-21.0.26.jar"
+          }
+        },
+        {
+          "id": "Choups_Drakvyrn_Mod__v3.0.4__for_1.21.1",
+          "name": "Choups Drakvyrn Mod (v3.0.4) for 1.21.1",
+          "type": "File",
+          "artifact": {
+            "size": 3195512,
+            "MD5": "c3228b0bcf5a1a29c2b6bf1e5e2e347b",
+            "path": "mods/Choups Drakvyrn Mod (v3.0.4) for 1.21.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/Choups.Drakvyrn.Mod.v3.0.4.for.1.21.1.jar"
+          }
+        },
+        {
+          "id": "Corgilib-NeoForge-1.21.1-5.0.0.9",
+          "name": "Corgilib-NeoForge-1.21.1-5.0.0.9",
+          "type": "File",
+          "artifact": {
+            "size": 309763,
+            "MD5": "c03b02005b735e2221438a5346d8c77f",
+            "path": "mods/Corgilib-NeoForge-1.21.1-5.0.0.9.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/Corgilib-NeoForge-1.21.1-5.0.0.9.jar"
+          }
+        },
+        {
+          "id": "DungeonsArise-1.21.1-2.1.68-release",
+          "name": "DungeonsArise-1.21.1-2.1.68-release",
+          "type": "File",
+          "artifact": {
+            "size": 11842679,
+            "MD5": "8c803078cb52411a40201d6e69a23529",
+            "path": "mods/DungeonsArise-1.21.1-2.1.68-release.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/DungeonsArise-1.21.1-2.1.68-release.jar"
+          }
+        },
+        {
+          "id": "Galosphere-1.21.1-1.5.5-NeoForge",
+          "name": "Galosphere-1.21.1-1.5.5-NeoForge",
+          "type": "File",
+          "artifact": {
+            "size": 35545869,
+            "MD5": "a2c1753703030bce0d38ed5af29e2c24",
+            "path": "mods/Galosphere-1.21.1-1.5.5-NeoForge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/Galosphere-1.21.1-1.5.5-NeoForge.jar"
+          }
+        },
+        {
+          "id": "IllagerInvasion-v21.1.6-1.21.1-NeoForge",
+          "name": "IllagerInvasion-v21.1.6-1.21.1-NeoForge",
+          "type": "File",
+          "artifact": {
+            "size": 2361701,
+            "MD5": "38b505e1a2055b99a0fc9a7bd6caf0cc",
+            "path": "mods/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar"
+          }
+        },
+        {
+          "id": "MoogsOceanStructures-universal-1.21-1.1.0",
+          "name": "MoogsOceanStructures-universal-1.21-1.1.0",
+          "type": "File",
+          "artifact": {
+            "size": 1590667,
+            "MD5": "c8e6ff1a3b6e9201af24bab9dd82b705",
+            "path": "mods/MoogsOceanStructures-universal-1.21-1.1.0.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/MoogsOceanStructures-universal-1.21-1.1.0.jar"
+          }
+        },
+        {
+          "id": "MoogsStructureLib-neoforge-1.21.1-3.1.2",
+          "name": "MoogsStructureLib-neoforge-1.21.1-3.1.2",
+          "type": "File",
+          "artifact": {
+            "size": 413682,
+            "MD5": "5bfe56b314df3e80aecf81244e47ba9a",
+            "path": "mods/MoogsStructureLib-neoforge-1.21.1-3.1.2.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/MoogsStructureLib-neoforge-1.21.1-3.1.2.jar"
+          }
+        },
+        {
+          "id": "NeoEnchant-5.14.0",
+          "name": "NeoEnchant-5.14.0",
+          "type": "File",
+          "artifact": {
+            "size": 806164,
+            "MD5": "864f0c105a96d95bef51ca29d7f00051",
+            "path": "mods/NeoEnchant-5.14.0.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/NeoEnchant-5.14.0.jar"
+          }
+        },
+        {
+          "id": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0",
+          "name": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0",
+          "type": "File",
+          "artifact": {
+            "size": 20484967,
+            "MD5": "6576211fdac34b5b288850144e1547a7",
+            "path": "mods/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar"
+          }
+        },
+        {
+          "id": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2",
+          "name": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2",
+          "type": "File",
+          "artifact": {
+            "size": 167431,
+            "MD5": "d74ee8913f910eda8b20c83bf61f63b6",
+            "path": "mods/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar"
+          }
+        },
+        {
+          "id": "Ore_And_More_for_Neoforge_1.21.1__v8.0.0_",
+          "name": "Ore And More for Neoforge 1.21.1 (v8.0.0)",
+          "type": "File",
+          "artifact": {
+            "size": 2173945,
+            "MD5": "ec9ffce4b5ce015398ce8e88dd40929b",
+            "path": "mods/Ore And More for Neoforge 1.21.1 (v8.0.0).jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/Ore.And.More.for.Neoforge.1.21.1.v8.0.0.jar"
+          }
+        },
+        {
+          "id": "PuzzlesLib-v21.1.60-mc1.21.1-NeoForge",
+          "name": "PuzzlesLib-v21.1.60-mc1.21.1-NeoForge",
+          "type": "File",
+          "artifact": {
+            "size": 1442182,
+            "MD5": "388e99c69942cb7ff195e80f60f0bf13",
+            "path": "mods/PuzzlesLib-v21.1.60-mc1.21.1-NeoForge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/PuzzlesLib-v21.1.60-mc1.21.1-NeoForge.jar"
+          }
+        },
+        {
+          "id": "TerraBlender-neoforge-1.21.1-4.1.0.8",
+          "name": "TerraBlender-neoforge-1.21.1-4.1.0.8",
+          "type": "File",
+          "artifact": {
+            "size": 120364,
+            "MD5": "9510cef4ca24d7f6bc3144dbf6693f7d",
+            "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+          }
+        },
+        {
+          "id": "The_Undergarden-1.21.1-0.9.6",
+          "name": "The_Undergarden-1.21.1-0.9.6",
+          "type": "File",
+          "artifact": {
+            "size": 45294936,
+            "MD5": "e60107eb8cc3cab98883acb91e124e05",
+            "path": "mods/The_Undergarden-1.21.1-0.9.6.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/The_Undergarden-1.21.1-0.9.6.jar"
+          }
+        },
+        {
+          "id": "YungsApi-1.21.1-NeoForge-5.1.8",
+          "name": "YungsApi-1.21.1-NeoForge-5.1.8",
+          "type": "File",
+          "artifact": {
+            "size": 389834,
+            "MD5": "3ebbdb2620b4b8a97166653479df9809",
+            "path": "mods/YungsApi-1.21.1-NeoForge-5.1.8.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/YungsApi-1.21.1-NeoForge-5.1.8.jar"
+          }
+        },
+        {
+          "id": "YungsBetterCaves-1.21.1-NeoForge-3.1.6",
+          "name": "YungsBetterCaves-1.21.1-NeoForge-3.1.6",
+          "type": "File",
+          "artifact": {
+            "size": 400316,
+            "MD5": "4f1fa10a208291f6986f2fc44313da0a",
+            "path": "mods/YungsBetterCaves-1.21.1-NeoForge-3.1.6.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/YungsBetterCaves-1.21.1-NeoForge-3.1.6.jar"
+          }
+        },
+        {
+          "id": "adastra-1.21.1-1.16.25-neoforge",
+          "name": "adastra-1.21.1-1.16.25-neoforge",
+          "type": "File",
+          "artifact": {
+            "size": 7300825,
+            "MD5": "ec885f7f3a4dc521cc2a74e3a0e556c8",
+            "path": "mods/adastra-1.21.1-1.16.25-neoforge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/adastra-1.21.1-1.16.25-neoforge.jar"
+          }
+        },
+        {
+          "id": "aether-1.21.1-1.5.10-neoforge",
+          "name": "aether-1.21.1-1.5.10-neoforge",
+          "type": "File",
+          "artifact": {
+            "size": 40223909,
+            "MD5": "87bb550408f2833299a93980c2f41bb0",
+            "path": "mods/aether-1.21.1-1.5.10-neoforge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/aether-1.21.1-1.5.10-neoforge.jar"
+          }
+        },
+        {
+          "id": "architectury-13.0.11-neoforge",
+          "name": "architectury-13.0.11-neoforge",
+          "type": "File",
+          "artifact": {
+            "size": 584734,
+            "MD5": "aefbea361809755c331126bcff6e6d3e",
+            "path": "mods/architectury-13.0.11-neoforge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/architectury-13.0.11-neoforge.jar"
+          }
+        },
+        {
+          "id": "astral_dimension-neoforge-1.21.1-3.0",
+          "name": "astral_dimension-neoforge-1.21.1-3.0",
+          "type": "File",
+          "artifact": {
+            "size": 20954780,
+            "MD5": "d3687f2a3db5d38c71535511baeed2f9",
+            "path": "mods/astral_dimension-neoforge-1.21.1-3.0.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/astral_dimension-neoforge-1.21.1-3.0.jar"
+          }
+        },
+        {
+          "id": "bclib-21.0.26",
+          "name": "bclib-21.0.26",
+          "type": "File",
+          "artifact": {
+            "size": 2159176,
+            "MD5": "2011f724f920c0e97f4033060c97f32c",
+            "path": "mods/bclib-21.0.26.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/bclib-21.0.26.jar"
+          }
+        },
+        {
+          "id": "cloth-config-15.0.140-neoforge",
+          "name": "cloth-config-15.0.140-neoforge",
+          "type": "File",
+          "artifact": {
+            "size": 1163890,
+            "MD5": "4c3757160403fcccb8ad468c2ea22862",
+            "path": "mods/cloth-config-15.0.140-neoforge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/cloth-config-15.0.140-neoforge.jar"
+          }
+        },
+        {
+          "id": "comforts-neoforge-9.0.5_1.21.1",
+          "name": "comforts-neoforge-9.0.5+1.21.1",
+          "type": "File",
+          "artifact": {
+            "size": 422658,
+            "MD5": "ba7a318dcf4190a27e017eacac47427e",
+            "path": "mods/comforts-neoforge-9.0.5+1.21.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/comforts-neoforge-9.0.5%2B1.21.1.jar"
+          }
+        },
+        {
+          "id": "common-storage-lib-neoforge-1.21.1-0.0.10",
+          "name": "common-storage-lib-neoforge-1.21.1-0.0.10",
+          "type": "File",
+          "artifact": {
+            "size": 309860,
+            "MD5": "b77c0efa2d4e8738ce40710cf826ecbd",
+            "path": "mods/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/common-storage-lib-neoforge-1.21.1-0.0.10.jar"
+          }
+        },
+        {
+          "id": "cosmeticslite-1.0.2",
+          "name": "cosmeticslite-1.0.2",
+          "type": "File",
+          "artifact": {
+            "size": 557128,
+            "MD5": "064123ea5ad425c165a629c1b71cdfa0",
+            "path": "mods/cosmeticslite-1.0.2.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/cosmeticslite-1.0.2.jar"
+          }
+        },
+        {
+          "id": "cristellib-neoforge-1.21.1-3.1.7",
+          "name": "cristellib-neoforge-1.21.1-3.1.7",
+          "type": "File",
+          "artifact": {
+            "size": 583525,
+            "MD5": "6433ae895a143e145165e97beea07077",
+            "path": "mods/cristellib-neoforge-1.21.1-3.1.7.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/cristellib-neoforge-1.21.1-3.1.7.jar"
+          }
+        },
+        {
+          "id": "curios-neoforge-9.5.1_1.21.1",
+          "name": "curios-neoforge-9.5.1+1.21.1",
+          "type": "File",
+          "artifact": {
+            "size": 410690,
+            "MD5": "e8f0a3574264bb202c153b90293dc84c",
+            "path": "mods/curios-neoforge-9.5.1+1.21.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/curios-neoforge-9.5.1%2B1.21.1.jar"
+          }
+        },
+        {
+          "id": "endermanoverhaul-neoforge-1.21.1-2.0.3",
+          "name": "endermanoverhaul-neoforge-1.21.1-2.0.3",
+          "type": "File",
+          "artifact": {
+            "size": 1330403,
+            "MD5": "03e87f38be1a7218c55f35676f6248ac",
+            "path": "mods/endermanoverhaul-neoforge-1.21.1-2.0.3.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
+          }
+        },
+        {
+          "id": "ephemeral_dimensions-1.0.3-neoforge-1.21.1",
+          "name": "ephemeral_dimensions-1.0.3-neoforge-1.21.1",
+          "type": "File",
+          "artifact": {
+            "size": 3098817,
+            "MD5": "92a3d57b4c9c2d86621a601dc587acd2",
+            "path": "mods/ephemeral_dimensions-1.0.3-neoforge-1.21.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/ephemeral_dimensions-1.0.3-neoforge-1.21.1.jar"
+          }
+        },
+        {
+          "id": "eternalstarlight-0.9.0_1.21.1_neoforge",
+          "name": "eternalstarlight-0.9.0+1.21.1+neoforge",
+          "type": "File",
+          "artifact": {
+            "size": 53135932,
+            "MD5": "83189b5644612d75385ee10c9811ec43",
+            "path": "mods/eternalstarlight-0.9.0+1.21.1+neoforge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/eternalstarlight-0.9.0%2B1.21.1%2Bneoforge.jar"
+          }
+        },
+        {
+          "id": "fish_of_thieves-mc1.21.1-v21.1.2.1-neoforge",
+          "name": "fish_of_thieves-mc1.21.1-v21.1.2.1-neoforge",
+          "type": "File",
+          "artifact": {
+            "size": 1889611,
+            "MD5": "a49778d59eb7bb87c30a76febb8e6610",
+            "path": "mods/fish_of_thieves-mc1.21.1-v21.1.2.1-neoforge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/fish_of_thieves-mc1.21.1-v21.1.2.1-neoforge.jar"
+          }
+        },
+        {
+          "id": "framework-neoforge-1.21.1-0.13.11",
+          "name": "framework-neoforge-1.21.1-0.13.11",
+          "type": "File",
+          "artifact": {
+            "size": 387334,
+            "MD5": "06f94f31d9e0b59c8b42a5b0df7013d6",
+            "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/framework-neoforge-1.21.1-0.13.11.jar"
+          }
+        },
+        {
+          "id": "geckolib-neoforge-1.21.1-4.9.2",
+          "name": "geckolib-neoforge-1.21.1-4.9.2",
+          "type": "File",
+          "artifact": {
+            "size": 630584,
+            "MD5": "5cf29155ad6071b5dcba2ea24cd27350",
+            "path": "mods/geckolib-neoforge-1.21.1-4.9.2.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/geckolib-neoforge-1.21.1-4.9.2.jar"
+          }
+        },
+        {
+          "id": "immersiveores-1.21.1-1.2.0",
+          "name": "immersiveores-1.21.1-1.2.0",
+          "type": "File",
+          "artifact": {
+            "size": 481433,
+            "MD5": "ff12d759c9fb4b9ec94fd18ba9af6ca1",
+            "path": "mods/immersiveores-1.21.1-1.2.0.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/immersiveores-1.21.1-1.2.0.jar"
+          }
+        },
+        {
+          "id": "iris-neoforge-1.8.12_mc1.21.1",
+          "name": "iris-neoforge-1.8.12+mc1.21.1",
+          "type": "File",
+          "artifact": {
+            "size": 2438548,
+            "MD5": "6c1122aa7c2b1a4f24831e394c5b513f",
+            "path": "mods/iris-neoforge-1.8.12+mc1.21.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/iris-neoforge-1.8.12%2Bmc1.21.1.jar"
+          }
+        },
+        {
+          "id": "jei-1.21.1-neoforge-19.54.0.429",
+          "name": "jei-1.21.1-neoforge-19.54.0.429",
+          "type": "File",
+          "artifact": {
+            "size": 1856734,
+            "MD5": "6313fc0ca6253131935513c52fd74ac9",
+            "path": "mods/jei-1.21.1-neoforge-19.54.0.429.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/jei-1.21.1-neoforge-19.54.0.429.jar"
+          }
+        },
+        {
+          "id": "letsdo-wildernature-neoforge-1.1.5",
+          "name": "letsdo-wildernature-neoforge-1.1.5",
+          "type": "File",
+          "artifact": {
+            "size": 3352801,
+            "MD5": "c0ca71aaa95f72015919957af2576726",
+            "path": "mods/letsdo-wildernature-neoforge-1.1.5.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/letsdo-wildernature-neoforge-1.1.5.jar"
+          }
+        },
+        {
+          "id": "material-lib-21.1.0.1",
+          "name": "material-lib-21.1.0.1",
+          "type": "File",
+          "artifact": {
+            "size": 146890,
+            "MD5": "be60bad6530ba3b070f7736ff9d28310",
+            "path": "mods/material-lib-21.1.0.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/material-lib-21.1.0.1.jar"
+          }
+        },
+        {
+          "id": "mcw-furniture-3.4.1-mc1.21.1neoforge",
+          "name": "mcw-furniture-3.4.1-mc1.21.1neoforge",
+          "type": "File",
+          "artifact": {
+            "size": 2080436,
+            "MD5": "bef925460c964754872b28a13b2e2a74",
+            "path": "mods/mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/mcw-furniture-3.4.1-mc1.21.1neoforge.jar"
+          }
+        },
+        {
+          "id": "notenoughanimations-neoforge-1.12.4-mc1.21.1",
+          "name": "notenoughanimations-neoforge-1.12.4-mc1.21.1",
+          "type": "File",
+          "artifact": {
+            "size": 1939625,
+            "MD5": "c03ddc5499304f81f17be246c7e395a3",
+            "path": "mods/notenoughanimations-neoforge-1.12.4-mc1.21.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/notenoughanimations-neoforge-1.12.4-mc1.21.1.jar"
+          }
+        },
+        {
+          "id": "owo-lib-neoforge-0.12.15.5-beta.1_1.21",
+          "name": "owo-lib-neoforge-0.12.15.5-beta.1+1.21",
+          "type": "File",
+          "artifact": {
+            "size": 1221583,
+            "MD5": "4c8323c3d0493f7e82a2287e5ca9df7f",
+            "path": "mods/owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/owo-lib-neoforge-0.12.15.5-beta.1%2B1.21.jar"
+          }
+        },
+        {
+          "id": "refurbished_furniture-neoforge-1.21.1-1.0.22",
+          "name": "refurbished_furniture-neoforge-1.21.1-1.0.22",
+          "type": "File",
+          "artifact": {
+            "size": 7133477,
+            "MD5": "7379bc72b92f838949c073961dc72351",
+            "path": "mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/refurbished_furniture-neoforge-1.21.1-1.0.22.jar"
+          }
+        },
+        {
+          "id": "resourcefulconfig-neoforge-1.21-3.0.11",
+          "name": "resourcefulconfig-neoforge-1.21-3.0.11",
+          "type": "File",
+          "artifact": {
+            "size": 341009,
+            "MD5": "84ff2805a591b10d22b7e0c69b44246c",
+            "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/resourcefulconfig-neoforge-1.21-3.0.11.jar"
+          }
+        },
+        {
+          "id": "resourcefullib-neoforge-1.21-3.0.12",
+          "name": "resourcefullib-neoforge-1.21-3.0.12",
+          "type": "File",
+          "artifact": {
+            "size": 484332,
+            "MD5": "32da88903167d24bb20febeeb2c79225",
+            "path": "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/resourcefullib-neoforge-1.21-3.0.12.jar"
+          }
+        },
+        {
+          "id": "shieldnetworksit-1.0.0",
+          "name": "shieldnetworksit-1.0.0",
+          "type": "File",
+          "artifact": {
+            "size": 8164,
+            "MD5": "2d84a25e695a496e8f905b85f2a4b68f",
+            "path": "mods/shieldnetworksit-1.0.0.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/shieldnetworksit-1.0.0.jar"
+          }
+        },
+        {
+          "id": "sweety_archaeology-1.0.9b-neoforge-1.21.1",
+          "name": "sweety_archaeology-1.0.9b-neoforge-1.21.1",
+          "type": "File",
+          "artifact": {
+            "size": 1359367,
+            "MD5": "36119bbb708c41a66a5a95f550f6da7b",
+            "path": "mods/sweety_archaeology-1.0.9b-neoforge-1.21.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/sweety_archaeology-1.0.9b-neoforge-1.21.1.jar"
+          }
+        },
+        {
+          "id": "t_and_t-fabric-neoforge-1.13.11",
+          "name": "t_and_t-fabric-neoforge-1.13.11",
+          "type": "File",
+          "artifact": {
+            "size": 3553006,
+            "MD5": "85c641d5f8b58f7ab27c7c42e58489a7",
+            "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/t_and_t-fabric-neoforge-1.13.11.jar"
+          }
+        },
+        {
+          "id": "the_bumblezone-7.15.3_1.21.1-neoforge",
+          "name": "the_bumblezone-7.15.3+1.21.1-neoforge",
+          "type": "File",
+          "artifact": {
+            "size": 69672269,
+            "MD5": "726d8bfc4b68c2260d97aa7288b61712",
+            "path": "mods/the_bumblezone-7.15.3+1.21.1-neoforge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/the_bumblezone-7.15.3%2B1.21.1-neoforge.jar"
+          }
+        },
+        {
+          "id": "tide-neoforge-1.21.1-2.1.1",
+          "name": "tide-neoforge-1.21.1-2.1.1",
+          "type": "File",
+          "artifact": {
+            "size": 2155309,
+            "MD5": "cd3e89d6d441b85370d63ab2841514cb",
+            "path": "mods/tide-neoforge-1.21.1-2.1.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/tide-neoforge-1.21.1-2.1.1.jar"
+          }
+        },
+        {
+          "id": "travelersbackpack-neoforge-1.21.1-10.1.39",
+          "name": "travelersbackpack-neoforge-1.21.1-10.1.39",
+          "type": "File",
+          "artifact": {
+            "size": 1425397,
+            "MD5": "1f97e56688d8d799b60d966f5fe3748d",
+            "path": "mods/travelersbackpack-neoforge-1.21.1-10.1.39.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/travelersbackpack-neoforge-1.21.1-10.1.39.jar"
+          }
+        },
+        {
+          "id": "twilightforest-1.21.1-4.8.3345-universal",
+          "name": "twilightforest-1.21.1-4.8.3345-universal",
+          "type": "File",
+          "artifact": {
+            "size": 27154121,
+            "MD5": "c1e465c8b2855902368ff4679e1fc2e7",
+            "path": "mods/twilightforest-1.21.1-4.8.3345-universal.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/twilightforest-1.21.1-4.8.3345-universal.jar"
+          }
+        },
+        {
+          "id": "voicechat-neoforge-1.21.1-2.6.23",
+          "name": "voicechat-neoforge-1.21.1-2.6.23",
+          "type": "File",
+          "artifact": {
+            "size": 4921425,
+            "MD5": "f279f7c5b057c226009feda7df1e4535",
+            "path": "mods/voicechat-neoforge-1.21.1-2.6.23.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/voicechat-neoforge-1.21.1-2.6.23.jar"
+          }
+        },
+        {
+          "id": "worldweaver-21.0.25",
+          "name": "worldweaver-21.0.25",
+          "type": "File",
+          "artifact": {
+            "size": 2215098,
+            "MD5": "39435b980e094e677ad037034b0e1eab",
+            "path": "mods/worldweaver-21.0.25.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/worldweaver-21.0.25.jar"
+          }
+        },
+        {
+          "id": "wunderlib-21.0.10",
+          "name": "wunderlib-21.0.10",
+          "type": "File",
+          "artifact": {
+            "size": 378820,
+            "MD5": "158054c26075ef18058081be7b6fe5b8",
+            "path": "mods/wunderlib-21.0.10.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/wunderlib-21.0.10.jar"
+          }
+        },
+        {
+          "id": "sodium-neoforge-0.6.13_mc1.21.1",
+          "name": "sodium-neoforge-0.6.13+mc1.21.1",
+          "type": "File",
+          "artifact": {
+            "size": 1162994,
+            "MD5": "e5018c782d851fea76be0205b7616e5d",
+            "path": "mods/sodium-neoforge-0.6.13+mc1.21.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/sodium-neoforge-0.6.13%2Bmc1.21.1.jar"
+          }
+        },
+        {
+          "id": "CreativeCore_NEOFORGE_v2.13.46_mc1.21.1",
+          "name": "CreativeCore_NEOFORGE_v2.13.46_mc1.21.1",
+          "type": "File",
+          "artifact": {
+            "size": 1235813,
+            "MD5": "aa2c9bc2c8e11f1bf4faee9fd7b99a82",
+            "path": "mods/CreativeCore_NEOFORGE_v2.13.46_mc1.21.1.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/CreativeCore_NEOFORGE_v2.13.46_mc1.21.1.jar"
+          }
+        },
+        {
+          "id": "waterframes-NEOFORGE-mc1.21.1-v2.1.23",
+          "name": "waterframes-NEOFORGE-mc1.21.1-v2.1.23",
+          "type": "File",
+          "artifact": {
+            "size": 256825,
+            "MD5": "5b139b7dce0909359a3dac75cbe5e309",
+            "path": "mods/waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar"
+          }
+        },
+        {
+          "id": "watermedia-2.1.37",
+          "name": "watermedia-2.1.37",
+          "type": "File",
+          "artifact": {
+            "size": 37046674,
+            "MD5": "4a09ad3ea22ad258802605b8aa929bbd",
+            "path": "mods/watermedia-2.1.37.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/watermedia-2.1.37.jar"
+          }
+        },
+        {
+          "id": "watermedia_youtube_plugin-2.1.2",
+          "name": "watermedia_youtube_plugin-2.1.2",
+          "type": "File",
+          "artifact": {
+            "size": 3830072,
+            "MD5": "5b0ed7502f1d3c0553e6d536d5a74d4a",
+            "path": "mods/watermedia_youtube_plugin-2.1.2.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/watermedia_youtube_plugin-2.1.2.jar"
+          }
+        },
+        {
+          "id": "vivecraft-1.21.1-1.3.15-neoforge",
+          "name": "vivecraft-1.21.1-1.3.15-neoforge",
+          "type": "File",
+          "artifact": {
+            "size": 5702557,
+            "MD5": "6076560371d84e9342212acdd57dbb2e",
+            "path": "mods/vivecraft-1.21.1-1.3.15-neoforge.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/vivecraft-1.21.1-1.3.15-neoforge.jar"
+          }
+        },
+        {
+          "id": "shieldnetwork-1.0.7",
+          "name": "shieldnetwork-1.0.7",
+          "type": "File",
+          "artifact": {
+            "size": 201939,
+            "MD5": "63cb8e3650f6a30c94f9d2790dc1a9d2",
+            "path": "mods/shieldnetwork-1.0.7.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/shieldnetwork-1.0.7.jar"
+          }
+        },
+        {
+          "id": "shieldnetworkhome-1.2.0",
+          "name": "shieldnetworkhome-1.2.0",
+          "type": "File",
+          "artifact": {
+            "size": 35571,
+            "MD5": "4223023dd7fb5832f3e989f110c7252a",
+            "path": "mods/shieldnetworkhome-1.2.0.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/shieldnetworkhome-1.2.0.jar"
+          }
+        },
+        {
+          "id": "shieldnetworkjobs-1.5.0",
+          "name": "shieldnetworkjobs-1.5.0",
+          "type": "File",
+          "artifact": {
+            "size": 148939,
+            "MD5": "1122dd3ac49bbeb266ff0519f503dc2e",
+            "path": "mods/shieldnetworkjobs-1.5.0.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/shieldnetworkjobs-1.5.0.jar"
+          }
+        },
+        {
+          "id": "shieldnetworkstaff-1.3.0",
+          "name": "shieldnetworkstaff-1.3.0",
+          "type": "File",
+          "artifact": {
+            "size": 112087,
+            "MD5": "8f73b23a69e98a0bde45698135727048",
+            "path": "mods/shieldnetworkstaff-1.3.0.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/shieldnetworkstaff-1.3.0.jar"
+          }
+        },
+        {
+          "id": "orbital_railgun-1.4.2-neoforge-beta.2",
+          "name": "orbital_railgun-1.4.2-neoforge-beta.2",
+          "type": "File",
+          "artifact": {
+            "size": 831563,
+            "MD5": "2fd9af0ddc402494bdd98e7462031947",
+            "path": "mods/orbital_railgun-1.4.2-neoforge-beta.2.jar",
+            "url": "https://github.com/consixou/Shield-Network-Releases/releases/download/mods-1.21.1-v1/orbital_railgun-1.4.2-neoforge-beta.2.jar"
+          }
+        }
+      ]
+    }
+  ]
+}
